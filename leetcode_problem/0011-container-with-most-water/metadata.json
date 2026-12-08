@@ -1,0 +1,19 @@
+{
+  "submission_id": "2212622849",
+  "problem_id": "11",
+  "frontend_id": "11",
+  "problem_title": "Container With Most Water",
+  "problem_slug": "container-with-most-water",
+  "difficulty": "Medium",
+  "language": "cpp",
+  "timestamp": 1796755083,
+  "submitted_at": "2026-12-08T18:38:03.000Z",
+  "result": "Not Accepted",
+  "accepted": false,
+  "status_display": "Internal Error",
+  "runtime": "N/A",
+  "runtime_percentile": null,
+  "memory": "N/A",
+  "memory_percentile": null,
+  "problem_url": "https://leetcode.com/problems/container-with-most-water/"
+}
