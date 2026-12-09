@@ -1,0 +1,19 @@
+{
+  "submission_id": "2213329011",
+  "problem_id": "15",
+  "frontend_id": "15",
+  "problem_title": "3Sum",
+  "problem_slug": "3sum",
+  "difficulty": "Medium",
+  "language": "cpp",
+  "timestamp": 1796834223,
+  "submitted_at": "2026-12-09T16:37:03.000Z",
+  "result": "Not Accepted",
+  "accepted": false,
+  "status_display": "Internal Error",
+  "runtime": "N/A",
+  "runtime_percentile": null,
+  "memory": "N/A",
+  "memory_percentile": null,
+  "problem_url": "https://leetcode.com/problems/3sum/"
+}
