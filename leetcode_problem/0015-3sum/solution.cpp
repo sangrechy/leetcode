@@ -1,21 +1,24 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
+        vector<vector<int>> ans={};
         sort(nums.begin(),nums.end());
-        vector<vector<int>> v={};
-        for (int k=0;k<(nums.size()-2);k++){
-            unordered_map<int,int> h={};
-            for (int i=k+1;i<nums.size();i++){
-                if (k>0 && nums[k-1]==nums[k])continue;
-                int t=nums[i]+nums[k];
-                t*=-1;
-                if (h.contains(nums[i])){
-                    v.push_back({nums[i],nums[k],t});
-                    while (i+1<nums.size() && nums[i]==nums[i+1]){i++;}
-                    }
-                h[t]=0;
+        for (int i=0;i<nums.size();i++){
+            while(i>0 && nums[i]==nums[i-1])i++;
+            int l=i+1;
+            int r=nums.size()-1;
+            while (l<r){
+                while(l<nums.size()-1 && nums[l]==nums[l+1]){l++;continue;}
+                while(r<nums.size()-1 && nums[r]==nums[r-1]){r--;continue;}
+                
+                if ((nums[l]+nums[r])==(-1*nums[i])){
+                    ans.push_back({nums[i],nums[l],nums[r]});
+                    l++;r--;
+                    continue;}
+                if (nums[l]+nums[r]>(-nums[i]))r--;
+                else l++;
             }
         }
-        return v;
+        return ans;
     }
 };
